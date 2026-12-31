@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | SportPivot</title>
+  <meta name="description" content="Read the SportPivot Privacy Policy to learn how the app handles delivery form information, local storage, service pages, permissions, and support emails.">
+  <meta name="theme-color" content="#fff9f2">
+  <link rel="icon" href="assets/sportpivot-logo.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="SportPivot Support home">
+        <img src="assets/sportpivot-logo.jpg" alt="">
+        <span>SportPivot</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html#help">Help Center</a>
+        <a class="nav-link" href="index.html#contact">Contact</a>
+        <a class="nav-link" href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a class="nav-link nav-cta" href="mailto:techx90@outlook.com?subject=SportPivot%20Privacy%20Question">Email Us</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="legal-hero">
+      <div class="container">
+        <p class="eyebrow">Legal &amp; Privacy</p>
+        <h1>SportPivot Privacy Policy</h1>
+        <p>This Privacy Policy explains how SportPivot handles information when you use the app, prepare a delivery request, view an in-app service page, or contact technical support.</p>
+        <div class="legal-meta">
+          <span class="meta-pill">Effective: December 31, 2026</span>
+          <span class="meta-pill">Last updated: December 31, 2026</span>
+          <span class="meta-pill">Applies to SportPivot v1.0</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container legal-layout">
+      <aside class="toc" aria-label="Privacy Policy contents">
+        <strong>On this page</strong>
+        <a href="#overview">1. Overview</a>
+        <a href="#information">2. Information you provide</a>
+        <a href="#use">3. How information is used</a>
+        <a href="#service-page">4. Service page requests</a>
+        <a href="#storage">5. Storage and retention</a>
+        <a href="#sharing">6. Sharing and third parties</a>
+        <a href="#permissions">7. App permissions</a>
+        <a href="#security">8. Security</a>
+        <a href="#choices">9. Your choices</a>
+        <a href="#children">10. Children’s privacy</a>
+        <a href="#international">11. International processing</a>
+        <a href="#changes">12. Policy changes</a>
+        <a href="#contact">13. Contact us</a>
+      </aside>
+
+      <article class="policy">
+        <section class="policy-section" id="overview">
+          <h2>1. Overview</h2>
+          <div class="policy-highlight">
+            SportPivot is designed to keep data handling simple: no account is required, no advertising trackers are included, and delivery form information is not automatically uploaded to a SportPivot order server.
+          </div>
+          <p>This Privacy Policy describes the current SportPivot iOS app and the informational website where this policy is published. By using SportPivot, you acknowledge the practices described below.</p>
+        </section>
+
+        <section class="policy-section" id="information">
+          <h2>2. Information you provide</h2>
+          <h3>Delivery request form</h3>
+          <p>When you prepare a doorstep delivery request, you may enter:</p>
+          <ul>
+            <li>Recipient name</li>
+            <li>Phone number</li>
+            <li>Doorstep delivery address</li>
+            <li>Dispatch email address</li>
+            <li>The gear item currently selected in the app</li>
+          </ul>
+          <p>This information is used to prepare a <code>mailto:</code> link for your device’s email app. SportPivot does not send the email from its own server.</p>
+
+          <h3>Support communications</h3>
+          <p>If you contact technical support by email or phone, you choose what information to provide. Email messages are transmitted through your email provider. Phone calls are handled through your telephone carrier.</p>
+        </section>
+
+        <section class="policy-section" id="use">
+          <h2>3. How information is used</h2>
+          <p>Information you enter is used only for the following purposes:</p>
+          <ul>
+            <li>To prepare the subject, body, and recipient of a delivery request email.</li>
+            <li>To display the selected gear and price in the Delivery summary.</li>
+            <li>To clear personal delivery fields after sending and enforce the two-hour resend cooldown.</li>
+            <li>To respond to support questions, troubleshoot issues, and follow up on email tickets.</li>
+            <li>To maintain app security, prevent abuse, and comply with applicable law.</li>
+          </ul>
+          <p>SportPivot does not use your delivery form information for advertising, profiling, or sale to data brokers.</p>
+        </section>
+
+        <section class="policy-section" id="service-page">
+          <h2>4. Service page requests and in-app web content</h2>
+          <p>At startup, SportPivot checks whether a service-page link is already cached on your device. If a cached link exists, the app uses it without making a new request.</p>
+          <p>If no cached link exists, the app first checks whether a system proxy, PAC configuration, SOCKS proxy, or VPN/tunnel interface appears to be active. If one is detected, the app does not send the request. When this check passes, the app may send a POST request to:</p>
+          <p><code>https://api.lianqukej.com/ios/report_log</code></p>
+          <p>The request contains the app channel identifier <code>jh-sportpivot</code>, a random request identifier, and a timestamp. It does not contain your delivery form entries, contacts, location, or other personal information.</p>
+          <p>If the response contains a valid HTTP or HTTPS link, the link is stored in encrypted form on your device and may be displayed inside an in-app <code>WKWebView</code>. The app adds layout parameters such as status-bar height and tab-bar height when loading that page. A third-party service page may have its own privacy practices, and SportPivot does not control that page’s content or data processing. Review the page’s own notices before providing information to it.</p>
+          <p>If the service page asks to open another app, the request is handled by the native app through the <code>openPrivacy</code> message channel. SportPivot does not receive the contents of the destination app.</p>
+        </section>
+
+        <section class="policy-section" id="storage">
+          <h2>5. Storage and retention</h2>
+          <h3>Delivery form information</h3>
+          <p>Delivery form information is kept in the app’s in-memory interface while you are using it. When you tap <strong>Send Email &amp; Book Delivery</strong> and the form is valid, recipient name, phone number, and address are cleared immediately, the Selected Gear summary is hidden, and only the dispatch email remains visible in the form. Ending the app process clears in-memory form entries.</p>
+
+          <h3>Resend cooldown</h3>
+          <p>After a valid send, the app stores the next allowed send time locally using Apple’s <code>UserDefaults</code> so that the two-hour cooldown survives an app restart. When the cooldown ends, the value is removed.</p>
+
+          <h3>Encrypted service-page cache</h3>
+          <p>If a valid service-page link is returned, the raw URL is encrypted with AES-GCM before being stored in <code>UserDefaults</code>. The encryption key is stored in the iOS Keychain. The cached link is reused on later launches and may remain until the app’s data is removed or the app is uninstalled.</p>
+
+          <h3>Email and support records</h3>
+          <p>Emails you send are retained by your email provider and by the support mailbox according to ordinary business and legal requirements. SportPivot does not maintain a cloud account or cloud order history in the current app version.</p>
+        </section>
+
+        <section class="policy-section" id="sharing">
+          <h2>6. Sharing and third parties</h2>
+          <p>SportPivot does not sell personal information. Information may be handled by:</p>
+          <ul>
+            <li><strong>Your email provider</strong>, when it transmits or stores a delivery or support email.</li>
+            <li><strong>Your telecommunications carrier</strong>, if you call the support number.</li>
+            <li><strong>Third-party service pages</strong>, if you interact with an in-app web page or open an external app.</li>
+            <li><strong>Apple and GitHub</strong>, as app distribution, infrastructure, or website hosting providers, subject to their own policies.</li>
+            <li><strong>Authorities or other parties</strong>, when required by law or reasonably necessary to protect rights, safety, and security.</li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="permissions">
+          <h2>7. App permissions and device access</h2>
+          <ul>
+            <li><strong>Camera:</strong> requested only if an in-app service-page feature needs scanning or photos. You can deny or revoke access in iOS Settings.</li>
+            <li><strong>Mail apps and external URL schemes:</strong> used when you choose to send email or open a supported external app.</li>
+            <li><strong>Contacts, precise location, microphone, photos:</strong> not requested by SportPivot v1.0.</li>
+            <li><strong>Keychain and local preferences:</strong> used to encrypt the optional service-page cache and remember resend cooldown timing.</li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="security">
+          <h2>8. Security</h2>
+          <p>We use reasonable technical measures designed to protect information handled by the app, including encrypted local storage for the service-page cache and transport encryption for the report request. No method of transmission or storage is completely secure. You are responsible for protecting access to your device and email account.</p>
+        </section>
+
+        <section class="policy-section" id="choices">
+          <h2>9. Your choices and rights</h2>
+          <ul>
+            <li>You can leave the delivery form blank or edit entries before sending.</li>
+            <li>You can select or cancel gear at any time.</li>
+            <li>You can decline camera access and continue using other app features.</li>
+            <li>You can uninstall the app to remove local preferences and the encrypted cache, subject to iOS behavior.</li>
+            <li>You can contact us to ask questions about personal information included in support communications.</li>
+          </ul>
+          <p>Depending on your location, you may have additional rights to access, correct, delete, or restrict processing of personal information. We will review reasonable requests and respond as required by applicable law.</p>
+        </section>
+
+        <section class="policy-section" id="children">
+          <h2>10. Children’s privacy</h2>
+          <p>SportPivot is not directed to children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has sent personal information through a support email, contact us so we can review and delete it where appropriate.</p>
+        </section>
+
+        <section class="policy-section" id="international">
+          <h2>11. International processing</h2>
+          <p>Your email provider, carrier, service-page provider, and support mailbox may process information in countries other than your own. Their processing is governed by their terms and privacy practices. Where required, we use reasonable safeguards for support communications under our control.</p>
+        </section>
+
+        <section class="policy-section" id="changes">
+          <h2>12. Policy changes</h2>
+          <p>We may update this Privacy Policy when app features, service providers, or legal requirements change. The updated date at the top of this page shows when the latest revision became effective. Material changes may also be described in the app or on this support website.</p>
+          <p>This policy is provided for transparency and does not create rights beyond those required by applicable law.</p>
+        </section>
+
+        <section class="policy-section" id="contact">
+          <h2>13. Contact us</h2>
+          <p>For privacy questions, technical support, or requests about information you sent to support, contact SportPivot using the details below.</p>
+          <div class="policy-contact">
+            <a href="mailto:techx90@outlook.com?subject=SportPivot%20Privacy%20Request">
+              <span>Email</span>
+              <strong>techx90@outlook.com</strong>
+            </a>
+            <a href="tel:3802529886">
+              <span>Phone</span>
+              <strong>3802529886</strong>
+            </a>
+          </div>
+          <p style="margin-top: 16px;">For the fastest help, include “Privacy Request” in the subject line and describe the specific concern.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div class="footer-links">
+        <a href="index.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:techx90@outlook.com">techx90@outlook.com</a>
+        <a href="tel:3802529886">3802529886</a>
+      </div>
+      <p class="footer-copy">© 2026 SportPivot. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
